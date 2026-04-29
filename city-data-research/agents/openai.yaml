@@ -1,0 +1,6 @@
+interface:
+  display_name: "City Data Research"
+  short_description: "Research municipal indicators and reports"
+  default_prompt: "Use $city-data-research to gather economic and demographic indicators for these cities and produce a sourced comparison table."
+policy:
+  allow_implicit_invocation: true
